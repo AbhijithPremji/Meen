@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meen by Chef Pillai | New Year's Eve Dinner, Signature Feast &amp; Nasrani Sadhya</title>
+  <meta
+    name="description"
+    content="Reserve your table at Meen by Chef Pillai. Choose from three curated culinary experiences: New Year's Eve Dinner, Signature Feast, and Nasrani Sadhya."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Branded Jumping-Fish Loader Screen -->
+  <div class="page-loader" id="pageLoader" role="status" aria-label="Loading Meen by Chef Pillai">
+    <div class="loader-seal">
+      <div class="loader-stage">
+        <div class="loader-logo-jump">
+          <img
+            src="assets/meen-logo.jpg"
+            alt="Meen by Chef Pillai"
+            class="loader-round-logo"
+            width="148"
+            height="148"
+          />
+        </div>
+        <svg viewBox="0 0 220 44" class="loader-ripples-svg" aria-hidden="true">
+          <ellipse class="ripple ripple-1" cx="110" cy="22" rx="56" ry="9" fill="none" stroke="#D4B678" stroke-width="1.6" />
+          <ellipse class="ripple ripple-2" cx="110" cy="22" rx="82" ry="13" fill="none" stroke="#D4B678" stroke-width="1.2" />
+          <path d="M24 20 Q67 11 110 20 T196 20" fill="none" stroke="#D4B678" stroke-width="1.6" stroke-opacity="0.55" />
+        </svg>
+      </div>
+      <div class="loader-brand">
+        <span class="brand-name">MEEN</span>
+        <span class="brand-sub">by Chef Pillai</span>
+      </div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Top Promo / Urgency Strip for Ad Traffic -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span class="announcement-dot" aria-hidden="true"></span>
+      <p>
+        <strong>New Year's Eve &amp; Day Buffet (INR 1,999++) • Chef's Signature Feast (Fri–Sun):</strong>
+        <a href="#reserve">Reserve Priority Table</a> or Call <a href="tel:+918714672925">+91 87146 72925</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Meen by Chef Pillai Home">
+        <img
+          src="assets/meen-logo.jpg"
+          alt="Meen by Chef Pillai Logo"
+          class="brand-logo"
+          width="52"
+          height="52"
+        />
+        <div class="brand-text">
+          <span class="brand-name">MEEN</span>
+          <span class="brand-sub">by Chef Pillai</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#programs">Programs</a>
+        <a href="#experience">The Craft</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+918714672925" class="header-phone" aria-label="Call +91 87146 72925">+91 87146 72925</a>
+        <a href="#reserve" class="btn btn-gold btn-sm">Reserve Table</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Chef Suresh Pillai's Coastal &amp; Heritage Kitchen</span>
+          <h1>Three Iconic Feasts.<br />One Unforgettable Table.</h1>
+          <p class="hero-subtitle">
+            Experience the soul of Kerala's coast and heirloom kitchens. Select your preferred dining program —
+            <strong>New Year's Eve Dinner</strong>, <strong>Signature Feast</strong>, or <strong>Nasrani Sadhya</strong> —
+            and request your priority reservation in under 60 seconds.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#reserve" class="btn btn-gold btn-lg">Book Your Experience</a>
+            <a href="#programs" class="btn btn-outline-light btn-lg">Explore the 3 Programs</a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">✦</span>
+              <span>Curated Multi-Course Menus</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">✦</span>
+              <span>Fresh Daily Coastal Catch</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon" aria-hidden="true">✦</span>
+              <span>Priority Hospitality Confirmation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <div class="showcase-logo-wrap">
+              <img
+                src="assets/meen-logo.jpg"
+                alt="Meen by Chef Pillai Crest"
+                class="showcase-logo"
+              />
+            </div>
+            <p class="showcase-quote">"Sneham Vaari Vitharatte — Let love be served in abundance."</p>
+            <div class="quick-program-list" aria-label="Quick select a program">
+              <button
+                type="button"
+                class="quick-program-btn"
+                data-select-program="New Year's Eve Dinner"
+              >
+                <span class="qp-title">New Year's Eve Dinner</span>
+                <span class="qp-meta">Dec 31 &amp; Jan 1 • INR 1,999++ →</span>
+              </button>
+              <button
+                type="button"
+                class="quick-program-btn"
+                data-select-program="Chef's Signature Feast"
+              >
+                <span class="qp-title">Chef's Signature Feast</span>
+                <span class="qp-meta">Dec 1–31 • Fri, Sat &amp; Sun →</span>
+              </button>
+              <button
+                type="button"
+                class="quick-program-btn"
+                data-select-program="Nasrani Sadhya"
+              >
+                <span class="qp-title">Nasrani Sadhya</span>
+                <span class="qp-meta">Syrian Christian Heritage →</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Programs Section -->
+    <section class="programs-section" id="programs">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Curated Dining Programs</span>
+          <h2>Choose Your Culinary Journey</h2>
+          <p>
+            Each program is thoughtfully crafted by Chef Pillai's culinary team with authentic spices, coastal provenance,
+            and warm Kerala hospitality.
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <!-- Program 1: New Year's Eve Dinner -->
+          <article class="program-card" data-program="New Year's Eve Dinner">
+            <div class="program-media program-art-nye">
+              <svg viewBox="0 0 400 240" class="program-svg" aria-hidden="true">
+                <defs>
+                  <radialGradient id="nyeGlow" cx="50%" cy="42%" r="55%">
+                    <stop offset="0%" stop-color="#D4B678" stop-opacity="0.34" />
+                    <stop offset="100%" stop-color="#141744" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="240" fill="#141744" />
+                <rect width="400" height="240" fill="url(#nyeGlow)" />
+                <circle cx="200" cy="115" r="68" fill="none" stroke="#D4B678" stroke-width="1.2" stroke-opacity="0.45" stroke-dasharray="4 6" />
+                <circle cx="200" cy="115" r="48" fill="none" stroke="#D4B678" stroke-width="1.5" stroke-opacity="0.7" />
+                <path d="M200 54 L205 74 L225 79 L205 84 L200 104 L195 84 L175 79 L195 74 Z" fill="#D4B678" opacity="0.9" />
+                <path d="M120 75 L123 84 L132 87 L123 90 L120 99 L117 90 L108 87 L117 84 Z" fill="#E5CC96" opacity="0.65" />
+                <path d="M284 140 L286 147 L293 149 L286 151 L284 158 L282 151 L275 149 L282 147 Z" fill="#E5CC96" opacity="0.65" />
+                <text x="200" y="138" text-anchor="middle" fill="#FAF7F0" font-family="Cinzel, Cormorant Garamond, Georgia, serif" font-size="24" font-weight="600" letter-spacing="3.5">INR 1,999++</text>
+                <text x="200" y="164" text-anchor="middle" fill="#D4B678" font-family="Manrope, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3">31 DEC 2026 &amp; 1 JAN 2027</text>
+              </svg>
+              <span class="program-badge badge-festive">INR 1,999++</span>
+            </div>
+            <div class="program-body">
+              <div class="program-meta-row">
+                <span class="program-tag">Great Flavors for a New Beginning</span>
+                <span class="program-timing">Live 2-Piece Band</span>
+              </div>
+              <h3>New Year's Eve Dinner</h3>
+              <p class="program-desc">
+                Celebrate the New Year at Meen by Chef Pillai with a special dining experience featuring Kerala's rich
+                culinary heritage, authentic flavours and signature preparations.
+              </p>
+              <ul class="program-highlights">
+                <li><strong>New Year's Eve Dinner:</strong> 31st December 2026 • INR 1,999++</li>
+                <li><strong>New Year's Day Dinner Buffet:</strong> 1st January 2027 • INR 1,999++</li>
+                <li><strong>Highlight:</strong> Live Music Performance by a Two-Piece Band</li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-primary btn-block select-program-cta"
+                data-select-program="New Year's Eve Dinner"
+              >
+                Select New Year's Eve Dinner
+              </button>
+            </div>
+          </article>
+
+          <!-- Program 2: Chef's Signature Feast -->
+          <article class="program-card featured-card" data-program="Chef's Signature Feast">
+            <div class="program-media program-art-sig">
+              <svg viewBox="0 0 400 240" class="program-svg" aria-hidden="true">
+                <defs>
+                  <radialGradient id="sigGlow" cx="50%" cy="50%" r="55%">
+                    <stop offset="0%" stop-color="#D4B678" stop-opacity="0.32" />
+                    <stop offset="100%" stop-color="#1E236B" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="240" fill="#1E236B" />
+                <rect width="400" height="240" fill="url(#sigGlow)" />
+                <path d="M40 185 Q120 162 200 185 T360 185" fill="none" stroke="#D4B678" stroke-width="1.5" stroke-opacity="0.45" />
+                <path d="M60 198 Q130 178 200 198 T340 198" fill="none" stroke="#D4B678" stroke-width="1.2" stroke-opacity="0.3" />
+                <path d="M120 112 C155 76, 225 76, 260 112 C275 102, 290 95, 295 92 C288 112, 288 112, 295 132 C290 129, 275 122, 260 112 C225 148, 155 148, 120 112 Z" fill="none" stroke="#D4B678" stroke-width="2.4" />
+                <circle cx="152" cy="107" r="4" fill="#D4B678" />
+                <text x="200" y="166" text-anchor="middle" fill="#FAF7F0" font-family="Cinzel, Cormorant Garamond, Georgia, serif" font-size="20" font-weight="600" letter-spacing="3">1–31 DEC • FRI–SUN</text>
+              </svg>
+              <span class="program-badge badge-signature">Fri, Sat &amp; Sun</span>
+            </div>
+            <div class="program-body">
+              <div class="program-meta-row">
+                <span class="program-tag">1st–31st December 2026</span>
+                <span class="program-timing">Every Fri, Sat &amp; Sun</span>
+              </div>
+              <h3>Chef's Signature Feast</h3>
+              <p class="program-desc">
+                Enjoy signature dishes inspired by traditional recipes and coastal flavours, prepared with Chef Pillai's
+                unique culinary touch.
+              </p>
+              <ul class="program-highlights">
+                <li>Available 1st–31st December 2026 (Friday, Saturday &amp; Sunday)</li>
+                <li>Signature dishes inspired by traditional coastal recipes</li>
+                <li>Prepared with Chef Pillai's unique culinary touch</li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-gold btn-block select-program-cta"
+                data-select-program="Chef's Signature Feast"
+              >
+                Select Chef's Signature Feast
+              </button>
+            </div>
+          </article>
+
+          <!-- Program 3: Nasrani Sadhya -->
+          <article class="program-card" data-program="Nasrani Sadhya">
+            <div class="program-media program-art-nasrani">
+              <svg viewBox="0 0 400 240" class="program-svg" aria-hidden="true">
+                <defs>
+                  <radialGradient id="nasGlow" cx="50%" cy="48%" r="55%">
+                    <stop offset="0%" stop-color="#D4B678" stop-opacity="0.28" />
+                    <stop offset="100%" stop-color="#17342E" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="240" fill="#17342E" />
+                <rect width="400" height="240" fill="url(#nasGlow)" />
+                <path d="M85 125 C125 78, 275 78, 315 125 C275 152, 125 152, 85 125 Z" fill="#214A41" stroke="#D4B678" stroke-width="1.8" />
+                <line x1="92" y1="125" x2="308" y2="125" stroke="#D4B678" stroke-width="1.2" stroke-opacity="0.7" />
+                <circle cx="155" cy="108" r="10" fill="none" stroke="#E5CC96" stroke-width="1.4" />
+                <circle cx="200" cy="104" r="12" fill="none" stroke="#E5CC96" stroke-width="1.4" />
+                <circle cx="245" cy="108" r="10" fill="none" stroke="#E5CC96" stroke-width="1.4" />
+                <text x="200" y="182" text-anchor="middle" fill="#FAF7F0" font-family="Cinzel, Cormorant Garamond, Georgia, serif" font-size="20" font-weight="600" letter-spacing="3">CHRISTMAS SADHYA</text>
+              </svg>
+              <span class="program-badge badge-heritage">Till 25th Dec</span>
+            </div>
+            <div class="program-body">
+              <div class="program-meta-row">
+                <span class="program-tag">Christmas Special • Ends Dec 25</span>
+                <span class="program-timing">0484 619 5548 / 87146 72918</span>
+              </div>
+              <h3>Nasrani Sadhya</h3>
+              <p class="program-desc">
+                The traditional flavours that bring alive the true spirit of Christmas. Explore a grand Nasrani Sadhya
+                featuring all the traditional delicacies that make Christmas truly special.
+              </p>
+              <ul class="program-highlights">
+                <li>Celebrate the season with authentic flavours &amp; cherished food traditions</li>
+                <li>Grand traditional Christmas Nasrani Sadhya spread</li>
+                <li>Reservations &amp; enquiries: <a href="tel:04846195548" style="color: var(--indigo-800); font-weight: 600;">0484 619 5548</a> / <a href="tel:+918714672918" style="color: var(--indigo-800); font-weight: 600;">87146 72918</a></li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-primary btn-block select-program-cta"
+                data-select-program="Nasrani Sadhya"
+              >
+                Select Nasrani Sadhya
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation & Ad Lead Form Section -->
+    <section class="reserve-section" id="reserve">
+      <div class="container reserve-grid">
+        <div class="reserve-info">
+          <span class="section-eyebrow eyebrow-light">Priority Table Request</span>
+          <h2>Reserve Your Seat at Meen</h2>
+          <p class="reserve-lead">
+            Complete the form to lock in your preferred program and seating. Our hospitality concierge will confirm your
+            table via phone or WhatsApp shortly.
+          </p>
+
+          <!-- Dynamic Selected Program Summary -->
+          <div class="selected-summary-card" id="selectedSummaryCard" aria-live="polite">
+            <span class="summary-label">Currently Selected Program</span>
+            <h3 id="summaryProgramTitle">New Year's Eve Dinner</h3>
+            <p id="summaryProgramDesc">
+              Dec 31 celebratory multi-course coastal tasting menu with festive ambiance.
+            </p>
+          </div>
+
+              <div class="concierge-perks">
+            <div class="perk-item">
+              <div class="perk-number">01</div>
+              <div>
+                <h4>Instant Request Acknowledgement</h4>
+                <p>Receive your booking reference immediately upon submission.</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-number">02</div>
+              <div>
+                <h4>Direct Reservations Desk</h4>
+                <p>For immediate assistance, call or WhatsApp <a href="tel:+918714672925" style="color: var(--gold-400); text-decoration: underline;">+91 87146 72925</a>.</p>
+              </div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-number">03</div>
+              <div>
+                <h4>No Prepayment Required to Inquire</h4>
+                <p>Speak directly with our desk before finalizing special seating details.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card-wrap theme-nye" id="formCardWrap">
+          <!-- Program Switcher Hint & Tabs -->
+          <p class="form-switch-hint">
+            <span class="hint-icon" aria-hidden="true">✦</span>
+            Select a program below to open its dedicated reservation form
+          </p>
+          <div class="form-program-tabs" role="tablist" aria-label="Choose Reservation Form">
+            <button
+              type="button"
+              class="form-tab-btn is-active"
+              role="tab"
+              aria-selected="true"
+              data-form-tab="New Year's Eve Dinner"
+            >
+              <span>New Year's Eve</span>
+              <small>Dinner</small>
+            </button>
+            <button
+              type="button"
+              class="form-tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-form-tab="Chef's Signature Feast"
+            >
+              <span>Chef's Signature</span>
+              <small>Feast</small>
+            </button>
+            <button
+              type="button"
+              class="form-tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-form-tab="Nasrani Sadhya"
+            >
+              <span>Nasrani Sadhya</span>
+              <small>Special</small>
+            </button>
+          </div>
+
+          <!-- Inside-Form Theme Effects Layer (clipped strictly inside .form-card-wrap) -->
+          <div class="form-fx-layer" aria-hidden="true">
+            <!-- 1. New Year's Eve: Frosted Ice Sprinkles -->
+            <div class="fx-nye">
+              <span class="ice-sprinkle s1">❄</span>
+              <span class="ice-sprinkle s2">✦</span>
+              <span class="ice-sprinkle s3">❄</span>
+              <span class="ice-sprinkle s4">•</span>
+              <span class="ice-sprinkle s5">❄</span>
+              <span class="ice-sprinkle s6">✦</span>
+              <span class="ice-sprinkle s7">•</span>
+              <span class="ice-sprinkle s8">❄</span>
+              <span class="ice-sprinkle s9">✦</span>
+              <span class="ice-sprinkle s10">❄</span>
+              <span class="ice-sprinkle s11">•</span>
+              <span class="ice-sprinkle s12">❄</span>
+            </div>
+
+            <!-- 2. Chef's Signature Feast: Bottom Projectile-Arc Orange Accents & Fire Sparks -->
+            <div class="fx-signature">
+              <span class="flame-arc flame-arc-dark"></span>
+              <span class="flame-arc flame-arc-light"></span>
+              <span class="fire-spark s1"></span>
+              <span class="fire-spark s2"></span>
+              <span class="fire-spark s3"></span>
+              <span class="fire-spark s4"></span>
+              <span class="fire-spark s5"></span>
+              <span class="fire-spark s6"></span>
+              <span class="fire-spark s7"></span>
+              <span class="fire-spark s8"></span>
+              <span class="fire-spark s9"></span>
+              <span class="fire-spark s10"></span>
+              <span class="fire-spark s11"></span>
+              <span class="fire-spark s12"></span>
+            </div>
+
+            <!-- 3. Nasrani Sadhya: Banana Leaf & Floating Curries -->
+            <div class="fx-nasrani">
+              <svg class="leaf-corner leaf-top-right" viewBox="0 0 180 140">
+                <path d="M180 0 C110 10, 45 55, 10 130 C75 115, 145 75, 180 0 Z" fill="#246B4C" opacity="0.28" />
+                <path d="M178 4 C118 32, 65 72, 16 126" fill="none" stroke="#8AD1A8" stroke-width="1.5" opacity="0.4" />
+              </svg>
+              <svg class="leaf-corner leaf-bottom-left" viewBox="0 0 180 140">
+                <path d="M0 140 C70 130, 135 85, 170 10 C105 25, 35 65, 0 140 Z" fill="#246B4C" opacity="0.25" />
+                <path d="M4 136 C64 108, 115 68, 164 14" fill="none" stroke="#8AD1A8" stroke-width="1.5" opacity="0.35" />
+              </svg>
+              <!-- Small floating curry bowls -->
+              <svg class="curry-float c1" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="18" fill="#D4B678" opacity="0.28" stroke="#A7E3C0" stroke-width="1.5" />
+                <circle cx="24" cy="24" r="12" fill="#D97724" opacity="0.55" />
+                <circle cx="21" cy="21" r="2.5" fill="#70C48E" opacity="0.8" />
+              </svg>
+              <svg class="curry-float c2" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="17" fill="#E5CC96" opacity="0.24" stroke="#A7E3C0" stroke-width="1.5" />
+                <circle cx="24" cy="24" r="11" fill="#F2D08A" opacity="0.55" />
+                <circle cx="26" cy="22" r="2" fill="#C0392B" opacity="0.65" />
+              </svg>
+              <svg class="curry-float c3" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="16" fill="#D4B678" opacity="0.24" stroke="#A7E3C0" stroke-width="1.5" />
+                <circle cx="24" cy="24" r="10" fill="#B84A27" opacity="0.55" />
+              </svg>
+              <svg class="curry-float c4" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="15" fill="#E5CC96" opacity="0.22" stroke="#A7E3C0" stroke-width="1.5" />
+                <circle cx="24" cy="24" r="9.5" fill="#E8B84B" opacity="0.55" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- FORM 1: New Year's Eve Dinner -->
+          <form id="form-nye" class="reservation-form is-active" data-program-form="New Year's Eve Dinner" novalidate>
+            <div class="form-header">
+              <span class="form-theme-badge">New Year Celebration • INR 1,999++</span>
+              <h3>New Year's Eve &amp; Day Reservation</h3>
+              <p>Live Music Performance by a Two-Piece Band • Fields with <span class="req">*</span> are required</p>
+            </div>
+
+            <div class="form-group">
+              <label for="nye-edition">Choose Celebration Date <span class="req">*</span></label>
+              <select id="nye-edition" name="edition" required>
+                <option value="New Year's Eve Dinner — 31st Dec 2026 (INR 1,999++)">
+                  New Year's Eve Dinner — 31st Dec 2026 (INR 1,999++)
+                </option>
+                <option value="New Year's Day Dinner Buffet — 1st Jan 2027 (INR 1,999++)">
+                  New Year's Day Dinner Buffet — 1st Jan 2027 (INR 1,999++)
+                </option>
+              </select>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="nye-name">Full Name <span class="req">*</span></label>
+                <input type="text" id="nye-name" name="fullName" placeholder="e.g., Arjun Menon" autocomplete="name" required />
+                <span class="field-error" data-error-for="fullName"></span>
+              </div>
+              <div class="form-group">
+                <label for="nye-phone">Phone / WhatsApp <span class="req">*</span></label>
+                <input type="tel" id="nye-phone" name="phone" placeholder="e.g., +91 87146 72925" autocomplete="tel" required />
+                <span class="field-error" data-error-for="phone"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="nye-email">Email Address <span class="req">*</span></label>
+                <input type="email" id="nye-email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="field-error" data-error-for="email"></span>
+              </div>
+              <div class="form-group">
+                <label for="nye-guests">Number of Guests <span class="req">*</span></label>
+                <select id="nye-guests" name="guests" required>
+                  <option value="2">2 Guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7-10">7 – 10 Guests</option>
+                  <option value="10+">10+ Guests (Group Table)</option>
+                </select>
+                <span class="field-error" data-error-for="guests"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="nye-seating">Preferred Seating <span class="req">*</span></label>
+              <select id="nye-seating" name="seating" required>
+                <option value="Dinner Early (7:00 PM – 9:00 PM)">Dinner Early (7:00 PM – 9:00 PM)</option>
+                <option value="Dinner Late / Countdown (9:30 PM Onwards)" selected>Dinner Late / Countdown (9:30 PM Onwards)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="nye-notes">Special Requests (Optional)</label>
+              <textarea id="nye-notes" name="notes" rows="2" placeholder="Celebration note, allergies, or seating preference..."></textarea>
+            </div>
+
+            <div class="form-group consent-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="consent" checked required />
+                <span>I agree to be contacted via phone, WhatsApp, or email regarding this reservation.</span>
+              </label>
+              <span class="field-error" data-error-for="consent"></span>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-lg btn-block">Reserve New Year's Table</button>
+          </form>
+
+          <!-- FORM 2: Chef's Signature Feast -->
+          <form id="form-signature" class="reservation-form hidden" data-program-form="Chef's Signature Feast" novalidate>
+            <div class="form-header">
+              <span class="form-theme-badge">1st–31st Dec 2026 • Fri, Sat &amp; Sun</span>
+              <h3>Chef's Signature Feast Booking</h3>
+              <p>Traditional recipes &amp; coastal flavours with Chef Pillai's touch • <span class="req">*</span> required</p>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="sig-name">Full Name <span class="req">*</span></label>
+                <input type="text" id="sig-name" name="fullName" placeholder="e.g., Arjun Menon" autocomplete="name" required />
+                <span class="field-error" data-error-for="fullName"></span>
+              </div>
+              <div class="form-group">
+                <label for="sig-phone">Phone / WhatsApp <span class="req">*</span></label>
+                <input type="tel" id="sig-phone" name="phone" placeholder="e.g., +91 87146 72925" autocomplete="tel" required />
+                <span class="field-error" data-error-for="phone"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="sig-email">Email Address <span class="req">*</span></label>
+                <input type="email" id="sig-email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="field-error" data-error-for="email"></span>
+              </div>
+              <div class="form-group">
+                <label for="sig-guests">Number of Guests <span class="req">*</span></label>
+                <select id="sig-guests" name="guests" required>
+                  <option value="2">2 Guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7-10">7 – 10 Guests</option>
+                  <option value="10+">10+ Guests</option>
+                </select>
+                <span class="field-error" data-error-for="guests"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="sig-date">Weekend Date (Fri–Sun) <span class="req">*</span></label>
+                <input type="date" id="sig-date" name="date" required />
+                <span class="field-error" data-error-for="date"></span>
+              </div>
+              <div class="form-group">
+                <label for="sig-seating">Preferred Seating <span class="req">*</span></label>
+                <select id="sig-seating" name="seating" required>
+                  <option value="Lunch (12:30 PM – 3:00 PM)">Lunch (12:30 PM – 3:00 PM)</option>
+                  <option value="Dinner (7:00 PM – 10:30 PM)" selected>Dinner (7:00 PM – 10:30 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sig-notes">Spice &amp; Dietary Notes (Optional)</label>
+              <textarea id="sig-notes" name="notes" rows="2" placeholder="Seafood preferences, spice level, or special occasion..."></textarea>
+            </div>
+
+            <div class="form-group consent-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="consent" checked required />
+                <span>I agree to be contacted via phone, WhatsApp, or email regarding this reservation.</span>
+              </label>
+              <span class="field-error" data-error-for="consent"></span>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-lg btn-block">Reserve Signature Feast</button>
+          </form>
+
+          <!-- FORM 3: Nasrani Sadhya -->
+          <form id="form-nasrani" class="reservation-form hidden" data-program-form="Nasrani Sadhya" novalidate>
+            <div class="form-header">
+              <span class="form-theme-badge">Christmas Special • Till 25th Dec • 0484 619 5548 / 87146 72918</span>
+              <h3>Nasrani Sadhya Reservation</h3>
+              <p>Available till tomorrow, 25th December 2026 • <span class="req">*</span> required</p>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="nas-name">Full Name <span class="req">*</span></label>
+                <input type="text" id="nas-name" name="fullName" placeholder="e.g., Arjun Menon" autocomplete="name" required />
+                <span class="field-error" data-error-for="fullName"></span>
+              </div>
+              <div class="form-group">
+                <label for="nas-phone">Phone / WhatsApp <span class="req">*</span></label>
+                <input type="tel" id="nas-phone" name="phone" placeholder="e.g., 87146 72918" autocomplete="tel" required />
+                <span class="field-error" data-error-for="phone"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="nas-email">Email Address <span class="req">*</span></label>
+                <input type="email" id="nas-email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="field-error" data-error-for="email"></span>
+              </div>
+              <div class="form-group">
+                <label for="nas-guests">Number of Guests <span class="req">*</span></label>
+                <select id="nas-guests" name="guests" required>
+                  <option value="2">2 Guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7-10">7 – 10 Guests (Family Sadhya)</option>
+                  <option value="10+">10+ Guests (Grand Table)</option>
+                </select>
+                <span class="field-error" data-error-for="guests"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="nas-date">Preferred Date (24th–25th Dec) <span class="req">*</span></label>
+                <input type="date" id="nas-date" name="date" min="2026-12-24" max="2026-12-25" value="2026-12-25" required />
+                <span class="field-error" data-error-for="date"></span>
+              </div>
+              <div class="form-group">
+                <label for="nas-seating">Preferred Sadhya Slot <span class="req">*</span></label>
+                <select id="nas-seating" name="seating" required>
+                  <option value="Lunch Sadhya (12:00 PM – 3:00 PM)" selected>Lunch Sadhya (12:00 PM – 3:00 PM)</option>
+                  <option value="Dinner Sadhya (7:00 PM – 10:00 PM)">Dinner Sadhya (7:00 PM – 10:00 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="nas-notes">Family &amp; Dietary Notes (Optional)</label>
+              <textarea id="nas-notes" name="notes" rows="2" placeholder="Kids seating, vegetarian requests, or Christmas celebration notes..."></textarea>
+            </div>
+
+            <div class="form-group consent-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="consent" checked required />
+                <span>I agree to be contacted via phone, WhatsApp, or email regarding this reservation.</span>
+              </label>
+              <span class="field-error" data-error-for="consent"></span>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-lg btn-block">Reserve Nasrani Sadhya</button>
+          </form>
+
+          <!-- Shared Success State -->
+          <div id="confirmationCard" class="confirmation-card hidden" role="status" aria-live="polite">
+            <div class="confirm-badge">✓ Request Received</div>
+            <h3>Thank you, <span id="confirmName">Guest</span>!</h3>
+            <p class="confirm-subtitle">
+              Your table request for <strong id="confirmProgram"></strong> has been logged. Our hospitality team will
+              reach out shortly to confirm your seating.
+            </p>
+
+            <div class="confirm-details">
+              <div class="confirm-row">
+                <span>Reference ID</span>
+                <strong id="confirmRef">MEEN-0000</strong>
+              </div>
+              <div class="confirm-row">
+                <span>Program</span>
+                <strong id="confirmProgramDetail">—</strong>
+              </div>
+              <div class="confirm-row">
+                <span>Date &amp; Seating</span>
+                <strong id="confirmDateSeating">—</strong>
+              </div>
+              <div class="confirm-row">
+                <span>Party Size</span>
+                <strong id="confirmGuests">—</strong>
+              </div>
+              <div class="confirm-row">
+                <span>Contact</span>
+                <strong id="confirmContact">—</strong>
+              </div>
+            </div>
+
+            <div class="confirm-actions">
+              <button type="button" class="btn btn-primary" id="newBookingBtn">
+                Make Another Request
+              </button>
+              <a href="#programs" class="btn btn-outline-dark">Review Programs</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Culinary Craft Section -->
+    <section class="craft-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">The Meen Philosophy</span>
+          <h2>Crafted by Chef Suresh Pillai</h2>
+          <p>
+            Rooted in Kerala's backwaters, coastal fishing harbours, and ancestral kitchens — every plate honours
+            tradition while celebrating bold, memorable flavours.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Coastal Provenance</h3>
+            <p>
+              Fresh catch sourced daily and paired with freshly ground Malabar black pepper, kudampuli, and cold-pressed
+              coconut oil.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Heirloom Recipes</h3>
+            <p>
+              From Fish Nirvana to the celebratory Nasrani Sadhya, each recipe preserves generations of culinary memory.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Abundant Hospitality</h3>
+            <p>
+              Guided by Chef Pillai's motto — <em>"Sneham Vaari Vitharatte"</em> — every guest is welcomed like family.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-eyebrow">Good to Know</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How does reservation confirmation work?</summary>
+            <p>
+              Once you submit the form above, you receive an instant reference ID. Our hospitality desk reviews seating
+              availability and calls or messages you on WhatsApp to finalize your table.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can we accommodate vegetarian guests or food allergies?</summary>
+            <p>
+              Yes. Please mention any dietary restrictions, seafood allergies, or vegetarian preferences in the Special
+              Requests field when submitting your booking so our kitchen can prepare accordingly.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are group and family bookings available for New Year's Eve Dinner?</summary>
+            <p>
+              Absolutely. Select "7 – 10 Guests" or "10+ Guests" in the guest selector, and our team will coordinate a
+              dedicated group table for your celebration.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/meen-logo.jpg" alt="Meen by Chef Pillai" class="footer-logo" width="48" height="48" />
+        <div>
+          <strong>MEEN by Chef Pillai</strong>
+          <p>New Year's Eve Dinner • Chef's Signature Feast • Nasrani Sadhya • <a href="tel:+918714672925" style="color: var(--gold-400);">+91 87146 72925</a></p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#programs">Programs</a>
+        <a href="#reserve">Reserve</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <p class="footer-copy">© 2026 Meen by Chef Pillai. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Conversion Bar -->
+  <div class="mobile-sticky-cta">
+    <div class="mobile-cat-pills" role="group" aria-label="Quick switch program">
+      <button type="button" class="mobile-cat-pill is-active" data-select-program="New Year's Eve Dinner">
+        NYE Dinner
+      </button>
+      <button type="button" class="mobile-cat-pill" data-select-program="Chef's Signature Feast">
+        Signature
+      </button>
+      <button type="button" class="mobile-cat-pill" data-select-program="Nasrani Sadhya">
+        Sadhya
+      </button>
+    </div>
+    <div class="mobile-sticky-row">
+      <div class="mobile-sticky-info">
+        <span class="ms-label">Selected:</span>
+        <strong id="mobileSelectedProgram">New Year's Eve Dinner</strong>
+      </div>
+      <a href="#reserve" class="btn btn-gold btn-sm">Reserve Now</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
